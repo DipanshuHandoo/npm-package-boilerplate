@@ -71,10 +71,10 @@
     "prepublishOnly": "node scripts/release.mjs --prepublish-guard"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.5",
-    "@biomejs/biome": "^2.5.15",
-    "@changesets/cli": "^3.0.3",
-    "@types/node": "^26.6.5",
+    "@arethetypeswrong/cli": "^0.18.6",
+    "@biomejs/biome": "^2.6.11",
+    "@changesets/cli": "^3.2.0",
+    "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
     "publint": "^0.3.25",
     "typescript": "^7.0.2"
